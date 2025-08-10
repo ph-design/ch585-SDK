@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="fe3ebb7c-586e-42d4-abd8-7d85796a1ff3" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/../../ADC/obj/ADC.hex" beforeDir="false" afterPath="$PROJECT_DIR$/../../ADC/obj/ADC.hex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ADC/src/Main.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../ADC/src/Main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../FLASH/.cproject" beforeDir="false" afterPath="$PROJECT_DIR$/../../FLASH/.cproject" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../FLASH/.project" beforeDir="false" afterPath="$PROJECT_DIR$/../../FLASH/.project" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../FLASH/.template" beforeDir="false" afterPath="$PROJECT_DIR$/../../FLASH/.template" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../FLASH/FLASH.wvproj" beforeDir="false" afterPath="$PROJECT_DIR$/../../FLASH/FLASH.wvproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED/.cproject" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED/.cproject" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED/.project" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED/.project" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED/.template" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED/.template" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED/LED.wvproj" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED/LED.wvproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED/obj/LED.hex" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED/obj/LED.hex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED/src/Main.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED/src/Main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/.cproject" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/.cproject" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/.project" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/.project" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/.template" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/.template" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/CompositeKM.wvproj" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/CompositeKM.wvproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/User/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/User/main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/User/usbd_compostie_km.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/User/usbd_compostie_km.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/obj/CompositeKM.hex" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/DEVICE/CompositeKM/obj/CompositeKM.hex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/.cproject" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/.cproject" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/.project" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/.project" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/.template" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/.template" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/HOST_KM.wvproj" beforeDir="false" afterPath="$PROJECT_DIR$/../../USB/USBHS/HOST_KM/HOST_KM.wvproj" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="316dlZj08J1ar3Lx2TgcctxkHb2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="fe3ebb7c-586e-42d4-abd8-7d85796a1ff3" name="更改" comment="" />
+      <created>1754848608880</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754848608880</updated>
+      <workItem from="1754848610444" duration="5000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
